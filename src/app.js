@@ -396,7 +396,7 @@
   var DIGESTS = (data.digests || []).map(function (d) {
     return {
       digest: d.kind, title: d.title, date: d.date, page: d.page, link: d.page, image: d.image,
-      summary: d.summary, source: 'Redaksi Jawa Timur Sepekan', section: 'jatim', lang: 'id', areas: [],
+      summary: d.summary, source: 'Redaksi', section: 'jatim', lang: 'id', areas: [],
     };
   });
 

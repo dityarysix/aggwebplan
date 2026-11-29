@@ -4,7 +4,7 @@ alamat: kontak
 deskripsi: Hubungi redaksi Jawa Timur Sepekan untuk koreksi, hak jawab, permintaan penghapusan, atau kerja sama.
 ---
 
-Redaksi Jawa Timur Sepekan dapat dihubungi melalui surel:
+Redaksi Jatim Sepekan dapat dihubungi melalui surel:
 
 **[redaksi@jatimsepekan.com](mailto:redaksi@jatimsepekan.com)**
 
@@ -17,4 +17,4 @@ Silakan hubungi kami untuk:
 
 Kami berusaha membalas setiap pesan dalam beberapa hari kerja.
 
-Redaksi, Jakarta.
+Redaksi Jatim Sepekan, Jakarta.

@@ -547,7 +547,7 @@ function renderDigestPage(template, d) {
     OG_IMAGE: d.image ? `<meta property="og:image" content="${escapeHtml(d.image)}">` : '',
     RUBRIC: DIGEST_LABEL[d.kind],
     NOTE: '<p class="story__note">Ringkasan ini ditulis dengan bantuan AI dari berita yang dikumpulkan Jawa Timur Sepekan. Setiap berita ditautkan ke sumber aslinya.</p>',
-    SOURCE: 'Redaksi Jawa Timur Sepekan',
+    SOURCE: 'Redaksi',
     DATE: escapeHtml(longDate(d.date)),
     DATETIME: escapeHtml(d.date),
     BODY: d.paragraphs.map((p) => `<p>${p.link ? linkLastWords(p.text, p.link) : escapeHtml(p.text)}</p>`).join('\n      '),
