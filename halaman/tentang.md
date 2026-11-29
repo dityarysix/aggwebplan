@@ -25,6 +25,6 @@ AI diminta hanya memakai fakta dari sumber, menjaga nama, angka, dan tanggal tet
 
 ## Redaksi
 
-Jawa Timur Sepekan dikelola oleh Redaksi Jatim Sepekan.
+Jawa Timur Sepekan dikelola oleh Redaksi.
 
 Untuk pertanyaan, koreksi, atau kerja sama, silakan hubungi kami melalui halaman [Kontak](https://jatimsepekan.com/kontak/).

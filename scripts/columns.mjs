@@ -54,8 +54,8 @@ export async function readPages(dir) {
   return pages;
 }
 
-// Returns the published columns, newest first. A column with a future date (Jakarta time) waits.
-export async function readColumns(dir) {
+// Returns the published columns (or, with prefix 'jelajah', the editor's own tourism stories), newest first. A column with a future date (Jakarta time) waits.
+export async function readColumns(dir, prefix = 'catatan') {
   let files = [];
   try { files = await readdir(dir); } catch { return []; }
   const today = new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10);
@@ -77,12 +77,12 @@ export async function readColumns(dir) {
     if (date > today) { console.log(`  column waiting until ${date}: ${file}`); continue; }
     columns.push({
       title: fields.judul,
-      author: fields.penulis || 'Redaksi Jawa Timur Sepekan',
+      author: fields.penulis || 'Redaksi',
       date: `${date}T01:00:00.000Z`,  // 08:00 WIB on that day
       image: /^https?:\/\//.test(fields.gambar || '') ? fields.gambar : null,
       summary: firstParagraph(match[2]),
       html: markdownToHtml(match[2]),
-      page: `catatan/${slugify(file.replace(/\.md$/, ''))}.html`,
+      page: `${prefix}/${slugify(file.replace(/\.md$/, ''))}.html`,
     });
   }
   return columns.sort((a, b) => b.date.localeCompare(a.date));

@@ -223,6 +223,33 @@
     card.appendChild(all);
   }
 
+  // The editor's own tourism stories, on top of the Jelajah Jatim tab only (in Indonesian).
+  function renderOwn() {
+    var section = document.getElementById('own');
+    var list = document.getElementById('own-list');
+    var items = data.own || [];
+    section.hidden = !items.length || state.section !== TOPIC || state.lang === 'en';
+    list.replaceChildren();
+    if (section.hidden) return;
+    items.forEach(function (c) {
+      var card = el('article', 'own__card');
+      var h = el('h3', 'title');
+      var a = el('a', null, c.title);
+      a.href = c.page;
+      h.appendChild(a);
+      card.appendChild(h);
+      var meta = el('p', 'meta');
+      meta.appendChild(el('b', null, c.author));
+      meta.appendChild(document.createTextNode(', ' + fmt(new Date(c.date), { weekday: 'long', day: 'numeric', month: 'long' })));
+      card.appendChild(meta);
+      card.appendChild(el('p', 'para', c.summary));
+      var more = el('a', 'more', 'Baca selengkapnya');
+      more.href = c.page;
+      card.appendChild(more);
+      list.appendChild(card);
+    });
+  }
+
   // "Ringkasan Harian" box next to the column: the latest daily wrap-up, the latest weekly one,
   // and the archive (Sorotan Utama only, in Indonesian).
   function renderDigestBox(kind, sectionId, cardId) {
@@ -593,6 +620,7 @@
     renderLead(featured[0]);
     renderHighlights(featured.slice(1));
     renderColumn();
+    renderOwn();
     renderDigestBoxes();
     renderPanels();
     renderDays(listed.filter(function (a) { return featured.indexOf(a) < 0; }));

@@ -583,14 +583,14 @@ ${items.map((d) => `        <li class="archive__item${d.kind === 'weekly' ? ' ar
 }
 
 // A "Catatan Sepekan" column page, written by the site's own editor (no AI, no sources line).
-function renderColumnPage(template, c) {
+function renderColumnPage(template, c, rubric = 'Catatan Sepekan') {
   const fill = {
     TITLE: escapeHtml(c.title),
     DESCRIPTION: escapeHtml(c.summary.slice(0, 160)),
     URL: `https://${DOMAIN}/${c.page}`,
     IMAGE: c.image ? `<figure class="story__image"><img src="${escapeHtml(c.image)}" alt="" referrerpolicy="no-referrer"></figure>` : '',
     OG_IMAGE: c.image ? `<meta property="og:image" content="${escapeHtml(c.image)}">` : '',
-    RUBRIC: 'Catatan Sepekan',
+    RUBRIC: rubric,
     SOURCE: escapeHtml(c.author),
     DATE: escapeHtml(longDate(c.date)),
     DATETIME: escapeHtml(c.date),
@@ -907,6 +907,12 @@ async function main() {
     renderColumnsPage(withVersions(await readFile(path.join(root, 'src', 'columns.html'), 'utf8'), '../'), columns));
   if (columns.length) console.log(`  Catatan Sepekan: ${columns.length} published`);
   data.columns = columns.slice(0, 1).map(({ html, ...c }) => ({ ...c, summary: shorten(c.summary, 320) }));
+  // Jelajah Jatim: the editor's own tourism stories, from jelajah/*.md, shown on top of that tab.
+  const own = await readColumns(path.join(root, 'jelajah'), 'jelajah');
+  if (own.length) await mkdir(path.join(dist, 'jelajah'), { recursive: true });
+  for (const c of own) await writeFile(path.join(dist, c.page), renderColumnPage(storyTemplate, c, 'Jelajah Jatim'));
+  if (own.length) console.log(`  Jelajah Jatim: ${own.length} own stories`);
+  data.own = own.slice(0, 6).map(({ html, ...c }) => ({ ...c, summary: shorten(c.summary, 240) }));
 
   // The site's own pages (Tentang Kami, Kontak, Kebijakan Privasi, Pedoman), from halaman/*.md.
   const sitePages = await readPages(path.join(root, 'halaman'));
@@ -929,6 +935,7 @@ async function main() {
     { loc: `https://${DOMAIN}/catatan/`, lastmod: columns[0]?.date || data.updated },
     ...sitePages.map((pg) => ({ loc: `https://${DOMAIN}/${pg.address}/`, lastmod: data.updated })),
     ...columns.map((c) => ({ loc: `https://${DOMAIN}/${c.page}`, lastmod: c.date })),
+    ...own.map((c) => ({ loc: `https://${DOMAIN}/${c.page}`, lastmod: c.date })),
     ...digests.map((d) => ({ loc: `https://${DOMAIN}/${d.page}`, lastmod: d.date })),
     ...withPages.map((a) => ({ loc: `https://${DOMAIN}/${a.page}`, lastmod: a.date })),
   ];

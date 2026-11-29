@@ -292,3 +292,10 @@ a.more { display: inline-block; text-decoration: none; }
   .picks { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); }
   .column__card .title { font-size: 1.6rem; }
 }
+
+/* ---------- Jelajah Jatim: the editor's own stories on top of the tab ---------- */
+.own { margin-bottom: 2rem; }
+.own__list { display: grid; gap: 1.5rem; }
+.own__card { padding-left: 1.1rem; border-left: 3px solid var(--bata); max-width: 46rem; }
+.own__card .title { margin: 0 0 .4rem; font-size: clamp(1.4rem, 2.2vw, 1.7rem); line-height: 1.15; font-weight: 700; }
+.own__card .para { font-size: 1.02rem; line-height: 1.6; margin-bottom: .75rem; }

@@ -17,4 +17,4 @@ Silakan hubungi kami untuk:
 
 Kami berusaha membalas setiap pesan dalam beberapa hari kerja.
 
-Redaksi Jatim Sepekan, Jakarta.
+Redaksi, Jakarta.

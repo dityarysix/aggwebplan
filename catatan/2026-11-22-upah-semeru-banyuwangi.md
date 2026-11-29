@@ -1,7 +1,7 @@
 ---
 judul: Upah Naik, Semeru Bergeliat, Banyuwangi Menebar Harapan
 tanggal: 2026-11-22
-penulis: Redaksi Jatim Sepekan
+penulis: Redaksi
 gambar:
 ---
 

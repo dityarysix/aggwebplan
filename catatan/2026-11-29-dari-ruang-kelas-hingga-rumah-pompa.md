@@ -1,7 +1,7 @@
 ---
 judul: Dari Ruang Kelas hingga Rumah Pompa: Sepekan yang Menguji Kepedulian Kita
 tanggal: 2026-11-29
-penulis: Redaksi Jatim Sepekan
+penulis: Redaksi
 gambar:
 ---
 
