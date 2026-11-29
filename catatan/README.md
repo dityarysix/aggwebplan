@@ -18,3 +18,7 @@ Header fields (between the two `---` lines):
 
 Files whose name starts with `_` (like `_contoh.md`) are never published.
 To unpublish a column, delete its file.
+
+A column that still contains a note like `[ANDA: ...]` is **not published**: the build skips it
+until every such note is replaced by your own text. You can also keep a draft safe by starting its
+file name with `_` (for example `_draf-2026-11-29.md`) and removing the `_` when it is ready.

@@ -71,6 +71,8 @@ export async function readColumns(dir) {
     }).filter((pair) => pair.length));
     const date = /^\d{4}-\d{2}-\d{2}$/.test(fields.tanggal || '') ? fields.tanggal : null;
     if (!fields.judul || !date) { console.log(`  column skipped (needs judul and tanggal YYYY-MM-DD): ${file}`); continue; }
+    // A draft that still has "[ANDA: ...]" notes is not published, so unfinished text never goes live.
+    if (/\[ANDA\b/i.test(text)) { console.log(`  column skipped (still has [ANDA ...] notes to fill in): ${file}`); continue; }
     if (date > today) { console.log(`  column waiting until ${date}: ${file}`); continue; }
     columns.push({
       title: fields.judul,
