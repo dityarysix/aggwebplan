@@ -1,7 +1,7 @@
 // Collects headlines from the RSS feeds in sources.json, adds them to the weekly archive
 // (data/archive.json) and builds the website into dist/.
 // Run with: npm run build
-import { readFile, writeFile, mkdir, copyFile, rm } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, copyFile, rm, cp } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
@@ -588,7 +588,7 @@ function renderColumnPage(template, c, rubric = 'Catatan Sepekan') {
     TITLE: escapeHtml(c.title),
     DESCRIPTION: escapeHtml(c.summary.slice(0, 160)),
     URL: `https://${DOMAIN}/${c.page}`,
-    IMAGE: c.image ? `<figure class="story__image"><img src="${escapeHtml(c.image)}" alt="" referrerpolicy="no-referrer"></figure>` : '',
+    IMAGE: c.image ? `<figure class="story__image"><img src="${escapeHtml(c.image)}" alt="${escapeHtml(c.title)}" referrerpolicy="no-referrer"></figure>${c.credit ? `<p class="story__credit">${c.creditLink ? `<a href="${escapeHtml(c.creditLink)}" rel="noopener">${escapeHtml(c.credit)}</a>` : escapeHtml(c.credit)}</p>` : ''}` : '',
     OG_IMAGE: c.image ? `<meta property="og:image" content="${escapeHtml(c.image)}">` : '',
     RUBRIC: rubric,
     SOURCE: escapeHtml(c.author),
@@ -862,6 +862,7 @@ async function main() {
   for (const file of ['style.css', 'app.js', 'favicon.svg']) await copyFile(path.join(root, 'src', file), path.join(dist, file));
   // Prayer times for the Jadwal Salat panel are calculated in the browser (adhan, MIT licence).
   await copyFile(path.join(root, 'node_modules', 'adhan', 'lib', 'bundles', 'adhan.umd.min.js'), path.join(dist, 'adhan.umd.min.js'));
+  await cp(path.join(root, 'foto'), path.join(dist, 'foto'), { recursive: true }).catch(() => {});  // the editor's own photos and credited official ones
   await writeFile(path.join(dist, 'CNAME'), DOMAIN + '\n'); // tells GitHub Pages which domain to answer
 
   // Browsers keep style.css and app.js for a while. A version number that changes with their

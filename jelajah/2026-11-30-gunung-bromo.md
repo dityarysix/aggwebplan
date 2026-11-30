@@ -2,7 +2,9 @@
 judul: Menjemput Fajar di Penanjakan: Catatan dari Gunung Bromo
 tanggal: 2026-11-30
 penulis: Redaksi
-gambar:
+gambar: https://jatimsepekan.com/foto/bromo-penanjakan.jpg
+kredit: Foto: Bukit Penanjakan, galeri TN Bromo Tengger Semeru (Ditjen KSDAE, Kementerian Kehutanan)
+kredit-tautan: https://ksdae.kehutanan.go.id/kawasan-konservasi/100242021/
 ---
 
 Gunung Bromo adalah salah satu gunung berapi aktif paling dikenal di Jawa Timur. Saya pernah menikmati matahari terbit dari Penanjakan dan naik ke kawahnya. Dua pengalaman itu membuat saya paham mengapa orang rela bangun dini hari untuk sampai ke sini.
@@ -49,3 +51,4 @@ Situs resmi TNBTS ([bromotenggersemeru.id](https://bromotenggersemeru.id/harga/b
 - [detikJatim: Kondisi Terkini Gunung Bromo Usai Erupsi](https://www.detik.com/jatim/berita/d-8740993/kondisi-terkini-gunung-bromo-usai-erupsi)
 - [Metro TV: Erupsi Gunung Bromo, TNBTS: Wisatawan Wajib Patuhi Batas Aman](https://www.metrotvnews.com/read/bVDC6J1g-erupsi-gunung-bromo-tnbts-wisatawan-wajib-patuhi-batas-aman)
 - [TNBTS: pendaftaran dan harga tiket](https://bromotenggersemeru.id/harga/bromo)
+- [Ditjen KSDAE: Profil TN Bromo Tengger Semeru (sumber foto)](https://ksdae.kehutanan.go.id/kawasan-konservasi/100242021/)

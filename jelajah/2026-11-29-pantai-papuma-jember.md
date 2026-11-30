@@ -2,7 +2,9 @@
 judul: Pesona Pantai Papuma: Pantai Ikonik Jember yang Masih Jarang Dikenal Orang Luar
 tanggal: 2026-11-29
 penulis: Redaksi
-gambar:
+gambar: https://jatimsepekan.com/foto/papuma-karang.jpg
+kredit: Foto: PPID Kabupaten Jember (ppid.jemberkab.go.id)
+kredit-tautan: https://ppid.jemberkab.go.id/berita/papuma-tetap-jadi-magnet-wisata-pantai-selatan-jember-20260331
 ---
 
 Saya sudah berkali-kali ke Pantai Papuma di Jember. Bagi warga Jember, pantai ini sudah akrab. Bagi pelancong dari luar kota, namanya masih jarang disebut, dan itulah yang membuat Papuma terasa seperti surga tersembunyi. Dari Bukit Siti Hinggil, pengunjung bisa melihat lautan lepas dan karang-karang besar yang dihantam ombak Samudra Hindia.
@@ -27,7 +29,7 @@ Ombak di Papuma umumnya ramah sehingga pengunjung bisa bermain air dan pasir, te
 
 ## Tiket dan Fasilitas
 
-Menurut [PPID Kabupaten Jember](https://ppid.jemberkab.go.id/berita/harga-tiket-watu-ulo-papuma-diberlakukan-satu-pintu-dan-sudah-terjangkau-20251220) pada Desember 2025, harga tiket Papuma adalah Rp25.000. Pemkab Jember dan PT Palawi sedang menyiapkan tiket satu pintu Watu Ulo dan Papuma, sehingga tarifnya bisa berubah. Periksa informasi terbaru sebelum berangkat. Perhutani juga menyediakan Foresta Resort Papuma bagi yang ingin menginap.
+Menurut [PPID Kabupaten Jember](https://ppid.jemberkab.go.id/berita/papuma-tetap-jadi-magnet-wisata-pantai-selatan-jember-20260331), sejak 4 Januari 2026 pengelola menerapkan tiket terpadu Papuma dan Watu Ulo seharga Rp12.500 per orang, sehingga pengunjung bisa masuk ke dua pantai dalam satu kunjungan. Tarif bisa berubah, jadi periksa informasi terbaru sebelum berangkat. Perhutani juga menyediakan Foresta Resort Papuma bagi yang ingin menginap.
 
 ## Tips
 
@@ -41,5 +43,5 @@ Menurut [PPID Kabupaten Jember](https://ppid.jemberkab.go.id/berita/harga-tiket-
 
 - [detikJatim: Menikmati Keindahan Pantai Papuma Jember Saat Liburan Akhir Tahun](https://www.detik.com/jatim/wisata/d-8279800/menikmati-keindahan-pantai-papuma-jember-saat-liburan-akhir-tahun)
 - [Perhutani: Tanjung Papuma](https://www.perhutani.co.id/en/product/tanjung-papuma/)
-- [PPID Kabupaten Jember: Harga tiket Watu Ulo Papuma diberlakukan satu pintu](https://ppid.jemberkab.go.id/berita/harga-tiket-watu-ulo-papuma-diberlakukan-satu-pintu-dan-sudah-terjangkau-20251220)
+- [PPID Kabupaten Jember: Papuma Tetap Jadi Magnet Wisata Pantai Selatan Jember (31 Maret 2026)](https://ppid.jemberkab.go.id/berita/papuma-tetap-jadi-magnet-wisata-pantai-selatan-jember-20260331)
 - [Wikipedia: Pantai Papuma](https://id.wikipedia.org/wiki/Pantai_Papuma)

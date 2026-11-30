@@ -299,3 +299,5 @@ a.more { display: inline-block; text-decoration: none; }
 .own__card { padding-left: 1.1rem; border-left: 3px solid var(--bata); max-width: 46rem; }
 .own__card .title { margin: 0 0 .4rem; font-size: clamp(1.4rem, 2.2vw, 1.7rem); line-height: 1.15; font-weight: 700; }
 .own__card .para { font-size: 1.02rem; line-height: 1.6; margin-bottom: .75rem; }
+.story__credit { margin: .4rem 0 0; font: 400 .8rem/1.4 var(--sans); color: var(--redup, #5C5850); }
+.story__credit a { color: inherit; text-decoration: underline; }

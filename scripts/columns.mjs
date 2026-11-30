@@ -80,6 +80,8 @@ export async function readColumns(dir, prefix = 'catatan') {
       author: fields.penulis || 'Redaksi',
       date: `${date}T01:00:00.000Z`,  // 08:00 WIB on that day
       image: /^https?:\/\//.test(fields.gambar || '') ? fields.gambar : null,
+      credit: fields.kredit || '',  // photo credit, e.g. "Foto: PPID Kabupaten Jember"
+      creditLink: /^https?:\/\//.test(fields['kredit-tautan'] || '') ? fields['kredit-tautan'] : '',
       summary: firstParagraph(match[2]),
       html: markdownToHtml(match[2]),
       page: `${prefix}/${slugify(file.replace(/\.md$/, ''))}.html`,
