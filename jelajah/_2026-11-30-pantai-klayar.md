@@ -21,11 +21,11 @@ Klayar juga dikenal lewat fenomena Seruling Samudra. Menurut [CNN Indonesia](htt
 
 Pantai Klayar berada di Desa Sendang, Kecamatan Donorojo, Kabupaten Pacitan, sekitar 40 kilometer ke arah barat dari pusat kota. Waktu tempuhnya disebut antara 45 menit dan 1,5 jam, tergantung sumber dan kondisi lalu lintas.
 
-Tarif masuk terakhir yang saya temukan adalah Rp15.000 untuk dewasa dan Rp10.000 untuk anak. Menurut [Badan Otorita Borobudur (Kemenparekraf)](https://bob.kemenparekraf.go.id/314084-pantai-klayar-pacitan/), tarif itu berlaku sejak 15 Februari 2021 berdasarkan Perda Pacitan Nomor 3 Tahun 2020. Tarif bisa berubah, jadi periksa informasi terbaru dari pengelola atau Dinas Pariwisata Pacitan sebelum berangkat.
+Tarif masuk terakhir yang saya temukan adalah Rp15.000 untuk dewasa dan Rp10.000 untuk anak. Menurut [Badan Otorita Borobudur (Kemenparekraf)](https://bob.kemenparekraf.go.id/314084-pantai-klayar-pacitan/), tarif itu berlaku sejak 15 Februari 2021 berdasarkan Perda Pacitan Nomor 3 Tahun 2020. Tarif bisa berubah, jadi periksa informasi terbaru dari pengelola atau Dinas Pariwisata Pacitan sebelum berangkat. Menurut [travelspromo.com](https://travelspromo.com/htm-wisata/pantai-klayar-pacitan/), pantai ini tidak menerapkan jam operasional dan bisa dikunjungi setiap hari selama 24 jam. Karena itu jam buka sebaiknya dikonfirmasi juga ke pengelola.
 
 ## Keselamatan
 
-Ombak di pesisir selatan bisa berubah kuat, dan batu karang yang tampak kokoh pun bisa licin saat terkena air. Nikmati Seruling Samudra dari jarak aman, jangan berenang atau mendekati tepian karang tanpa memperhatikan kondisi laut, dan ikuti arahan petugas setempat.
+Ombak di pesisir selatan bisa berubah kuat, dan batu karang yang tampak kokoh pun bisa licin saat terkena air. Nikmati Seruling Samudra dari jarak aman, jangan berenang atau mendekati tepian karang tanpa memperhatikan kondisi laut, dan ikuti arahan petugas setempat. Travelspromo.com menyebut pengunjung tidak dapat menyelam atau snorkeling di sini karena ombaknya tinggi dan besar.
 
 ## Tips
 
@@ -43,3 +43,4 @@ Ombak di pesisir selatan bisa berubah kuat, dan batu karang yang tampak kokoh pu
 - [CNN Indonesia: Seruling Laut dan Karang Sphinx di Pantai Klayar Pacitan](https://www.cnnindonesia.com/gaya-hidup/20201113170825-269-569540/seruling-laut-dan-karang-sphinx-di-pantai-klayar-pacitan)
 - [KBK News: Pesona Keajaiban Pantai Klayar](https://www.kbknews.id/pesona-keajaiban-pantai-klayar-batu-sphinx-hingga-seruling-samudera/)
 - [Badan Otorita Borobudur (Kemenparekraf): Pantai Klayar Pacitan](https://bob.kemenparekraf.go.id/314084-pantai-klayar-pacitan/)
+- [Travelspromo: Pantai Klayar Pacitan](https://travelspromo.com/htm-wisata/pantai-klayar-pacitan/)
