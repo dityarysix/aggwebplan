@@ -232,20 +232,35 @@
     list.replaceChildren();
     if (section.hidden) return;
     items.forEach(function (c) {
-      var card = el('article', 'own__card');
+      var card = el('article', 'own__card' + (c.image ? ' own__card--photo' : ''));
+      var body = el('div', 'own__body');
       var h = el('h3', 'title');
       var a = el('a', null, c.title);
       a.href = c.page;
       h.appendChild(a);
-      card.appendChild(h);
+      body.appendChild(h);
       var meta = el('p', 'meta');
       meta.appendChild(el('b', null, c.author));
       meta.appendChild(document.createTextNode(', ' + fmt(new Date(c.date), { weekday: 'long', day: 'numeric', month: 'long' })));
-      card.appendChild(meta);
-      card.appendChild(el('p', 'para', c.summary));
+      body.appendChild(meta);
+      body.appendChild(el('p', 'para', c.summary));
       var more = el('a', 'more', 'Baca selengkapnya');
       more.href = c.page;
-      card.appendChild(more);
+      body.appendChild(more);
+      card.appendChild(body);
+      if (c.image) {
+        var thumb = el('a', 'own__thumb');
+        thumb.href = c.page;
+        thumb.tabIndex = -1;
+        thumb.setAttribute('aria-hidden', 'true');
+        var img = document.createElement('img');
+        img.src = c.image;
+        img.alt = '';
+        img.loading = 'lazy';
+        img.referrerPolicy = 'no-referrer';
+        thumb.appendChild(img);
+        card.appendChild(thumb);
+      }
       list.appendChild(card);
     });
   }
