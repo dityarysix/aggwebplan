@@ -15,7 +15,7 @@ WBL dibangun di lokasi yang dahulu dikenal sebagai Pantai Tanjung Kodok. Menurut
 
 ## Wahana
 
-Daftar harga yang dipublikasikan pengelola menyebut tiket WBL mencakup 52 wahana dan fasilitas gratis, sedangkan detikJatim sebelumnya menyebut lebih dari 40 wahana. Di antaranya bioskop 3 dimensi, rumah sakit hantu, bumper car, drop zone, jet coaster, anjungan Wali Songo, kolam renang, waterboom, dan beach playground. Wikipedia juga mencatat Istana Bawah Laut, Space Shuttle, dan Taman Kaca. Pintu masuknya dihiasi patung kepiting raksasa dengan capit terbuka.
+Menurut [situs resmi WBL](https://wisatabaharilamongan.com/), tiket WBL mencakup 52 wahana dan fasilitas gratis, sedangkan detikJatim sebelumnya menyebut lebih dari 40 wahana. Di antaranya bioskop 3 dimensi, rumah sakit hantu, bumper car, drop zone, jet coaster, anjungan Wali Songo, kolam renang, waterboom, dan beach playground. Wikipedia juga mencatat Istana Bawah Laut, Space Shuttle, dan Taman Kaca. Pintu masuknya dihiasi patung kepiting raksasa dengan capit terbuka.
 
 Sebagian atraksi dikenakan biaya di luar tiket, misalnya banana boat dan Islamic Art Museum. Museum itu menyimpan koleksi dari sejumlah kerajaan Islam di Nusantara dan dunia, menurut detikJatim.
 
@@ -29,9 +29,9 @@ Di dekat WBL ada Tanjung Kodok Beach Resort. Menurut detikJatim, ini hotel binta
 
 ## Lokasi, Jam Buka, dan Tiket
 
-WBL berada di jalur pantai utara Surabaya–Tuban, Kecamatan Paciran. Daftar harga pengelola mencantumkan jam operasional pukul 08.30 sampai 16.30 WIB. [JDIH Kabupaten Lamongan](https://jdih.lamongankab.go.id/media/destinasi/wisata-bahari-lamongan) mencatat pukul 08.00 sampai 17.00 WIB, jadi konfirmasi jam terbaru ke pengelola sebelum berangkat.
+WBL berada di jalur pantai utara Surabaya–Tuban, Kecamatan Paciran. Situs resmi WBL mencantumkan jam operasional pukul 08.30 sampai 16.30 WIB. [JDIH Kabupaten Lamongan](https://jdih.lamongankab.go.id/media/destinasi/wisata-bahari-lamongan) mencatat pukul 08.00 sampai 17.00 WIB, jadi konfirmasi jam terbaru ke pengelola sebelum berangkat.
 
-Dinas Pariwisata Lamongan [mengumumkan](https://disbudporapar.lamongankab.go.id/posting/49092) harga tiket masuk WBL terbaru yang berlaku mulai Januari 2026. Menurut daftar harga yang dipublikasikan pengelola, tarifnya sebagai berikut (hari kerja Senin sampai Kamis; akhir pekan Jumat sampai Minggu, musim libur, dan libur nasional):
+Dinas Pariwisata Lamongan [mengumumkan](https://disbudporapar.lamongankab.go.id/posting/49092) harga tiket masuk WBL terbaru yang berlaku mulai Januari 2026. Menurut daftar harga di situs resmi WBL, tarifnya sebagai berikut (hari kerja Senin sampai Kamis; akhir pekan Jumat sampai Minggu, musim libur, dan libur nasional):
 
 - **Tiket WBL:** Rp85.000 hari kerja dan Rp110.000 akhir pekan. Mencakup 52 wahana dan fasilitas gratis, termasuk akses masuk wahana BSC.
 - **Entrance WBL (tiket masuk saja):** Rp55.000 hari kerja dan Rp65.000 akhir pekan. Mencakup 23 wahana dan fasilitas gratis, tidak mencakup semua wahana dan fasilitas, serta tidak berlaku untuk rombongan.
@@ -43,7 +43,7 @@ Pengelola menegaskan harga bisa berubah sewaktu-waktu, jadi periksa daftar harga
 
 ## Tips
 
-**Datang lebih awal:** WBL buka pukul 08.30 WIB menurut daftar harga pengelola. Datang saat jam buka memberi waktu lebih banyak untuk mencoba wahana populer sebelum antrean memanjang.
+**Datang lebih awal:** WBL buka pukul 08.30 WIB menurut situs resmi WBL. Datang saat jam buka memberi waktu lebih banyak untuk mencoba wahana populer sebelum antrean memanjang.
 
 **Pakaian:** pesisir utara cenderung panas dan terik. Pakai pakaian yang nyaman, topi, dan kacamata hitam.
 
@@ -59,6 +59,6 @@ Pengelola menegaskan harga bisa berubah sewaktu-waktu, jadi periksa daftar harga
 - [detikJatim: Daya Tarik Wisata Bahari Lamongan, Harga Tiket, Lokasi, dan Jam Bukanya](https://www.detik.com/jatim/wisata/d-7212161/daya-tarik-wisata-bahari-lamongan-harga-tiket-lokasi-dan-jam-bukanya)
 - [detikJatim: 5 Daya Tarik Tanjung Kodok Lamongan](https://www.detik.com/jatim/wisata/d-6379829/5-daya-tarik-tanjung-kodok-lamongan)
 - [JDIH Kabupaten Lamongan: Wisata Bahari Lamongan](https://jdih.lamongankab.go.id/media/destinasi/wisata-bahari-lamongan)
-- Daftar harga (price list) Wisata Bahari Lamongan, dipublikasikan pengelola
+- [Situs resmi Wisata Bahari Lamongan: daftar harga (price list)](https://wisatabaharilamongan.com/)
 - [Dinas Pariwisata Lamongan: Update Harga Tiket Masuk WBL](https://disbudporapar.lamongankab.go.id/posting/49092)
 - [Dinas Pariwisata Lamongan: Paket Bundling WBL dan Maharani Zoo & Goa](https://disbudporapar.lamongankab.go.id/posting/49091)
