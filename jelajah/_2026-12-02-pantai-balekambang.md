@@ -2,7 +2,9 @@
 judul: Pantai Balekambang: Pura di Atas Pulau Karang di Pesisir Selatan Malang
 tanggal: 2026-12-02
 penulis: Redaksi
-gambar:
+gambar: https://jatimsepekan.com/foto/balekambang.jpg
+kredit: Foto: Perumda Jasa Yasa Kabupaten Malang (jasayasa.malangkab.go.id)
+kredit-tautan: https://jasayasa.malangkab.go.id/berita/jasayasaadmin-pantai-balekambang-wisata-malang-yang-recommended-banget
 ---
 
 Pantai Balekambang berada di Dusun Sumber Jambe, Desa Srigonco, Kecamatan Bantur, Kabupaten Malang. Menurut [Wikipedia](https://id.wikipedia.org/wiki/Pantai_Balekambang), pantai di tepi Samudra Hindia ini sudah menjadi tempat wisata sejak 1985. Daya tariknya adalah panorama alam, ombak yang tinggi, pasir putih, dan tiga pulau kecil di dekat pantai. Pada 2019, data BPS Kabupaten Malang mencatat 513.264 wisatawan berkunjung ke sini.
