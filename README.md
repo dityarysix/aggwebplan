@@ -138,3 +138,10 @@ Three equal columns on Sorotan Utama (stacked on tablets and phones): the editor
 the latest weekly wrap-up and the latest daily wrap-up, each with a link to the archive. The
 latest weekly and daily wrap-up always stay in the page data, even if older than a week, so a
 skipped run never leaves a box empty.
+
+## Halaman rilis otomatis tidak diindeks Google
+
+Halaman `/berita/...` yang menceritakan ulang rilis resmi (ditulis AI) diberi `<meta name="robots" content="noindex, follow">` dan tidak dimasukkan ke `sitemap.xml`.
+Google sendiri menolak mengindeks sebagian besar halaman itu karena isinya mirip rilis aslinya. Pembaca tetap bisa membukanya dari halaman depan.
+Halaman yang tetap diindeks: ringkasan harian dan sepekan, Catatan Sepekan, tulisan Jelajah Jatim, dan halaman situs (Tentang, Kontak, Pedoman, Kebijakan Privasi).
+Untuk mengembalikan, hapus baris `ROBOTS` di `renderStoryPage` (`scripts/build.mjs`) dan tambahkan lagi `withPages` ke daftar `urls` sitemap.

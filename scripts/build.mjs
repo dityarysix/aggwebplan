@@ -452,6 +452,9 @@ function renderStoryPage(template, a) {
     URL: `https://${DOMAIN}/${a.page}`,
     IMAGE: a.image ? `<figure class="story__image"><img src="${escapeHtml(a.image)}" alt="" referrerpolicy="no-referrer"></figure>` : '',
     OG_IMAGE: a.image ? `<meta property="og:image" content="${escapeHtml(a.image)}">` : '',
+    // The automatic pages that retell an official release are kept out of Google (Google itself declines most of them as
+    // thin); readers still reach them from the front page. The wrap-ups, columns and own stories stay indexed.
+    ROBOTS: '<meta name="robots" content="noindex, follow">',
     RUBRIC: 'Rilis resmi',
     NOTE: `<p class="story__note">Berita ini disusun ulang dengan bantuan AI dari siaran pers resmi ${escapeHtml(a.source)}. Fakta, nama, dan angka berasal dari siaran pers tersebut.</p>`,
     SOURCE: escapeHtml(a.source),
@@ -938,7 +941,6 @@ async function main() {
     ...columns.map((c) => ({ loc: `https://${DOMAIN}/${c.page}`, lastmod: c.date })),
     ...own.map((c) => ({ loc: `https://${DOMAIN}/${c.page}`, lastmod: c.date })),
     ...digests.map((d) => ({ loc: `https://${DOMAIN}/${d.page}`, lastmod: d.date })),
-    ...withPages.map((a) => ({ loc: `https://${DOMAIN}/${a.page}`, lastmod: a.date })),
   ];
   await writeFile(path.join(dist, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n'
     + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
