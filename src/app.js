@@ -23,7 +23,7 @@
       sourceLine: 'Sumber',
       readAt: function (site) { return 'Berita selengkapnya dapat dibaca di ' + site; },
       official: 'Rilis resmi',
-      daily: 'Ringkasan harian', weekly: 'Ringkasan sepekan', archive: 'Arsip ringkasan',
+      daily: 'Ringkasan harian', weekly: 'Ringkasan sepekan', column: 'Catatan Sepekan', archive: 'Arsip ringkasan',
       officialSources: 'Rilis resmi pemerintah daerah',
       updated: 'Diperbarui',
       today: 'Hari ini', yesterday: 'Kemarin',
@@ -44,7 +44,7 @@
       sourceLine: 'Source',
       readAt: function (site) { return 'Read the full story at ' + site; },
       official: 'Official release',
-      daily: 'Daily wrap-up', weekly: 'Weekly wrap-up', archive: 'Wrap-up archive',
+      daily: 'Daily wrap-up', weekly: 'Weekly wrap-up', column: 'Weekly column', archive: 'Wrap-up archive',
       officialSources: 'Official releases from local governments',
       updated: 'Updated',
       today: 'Today', yesterday: 'Yesterday',
@@ -415,6 +415,19 @@
     };
   });
 
+  // A new Catatan Sepekan is the top story of Sorotan Utama for its first 2 hours on the site
+  // (firstSeen is set by the build), shaped like a wrap-up. Older than 3 days it never leads.
+  function leadColumn() {
+    var c = (data.columns || [])[0];
+    if (!c || !c.firstSeen || state.section !== 'utama' || state.lang === 'en') return null;
+    var seenAge = Date.now() - new Date(c.firstSeen);
+    if (seenAge < 0 || seenAge > 2 * 3600000 || Date.now() - new Date(c.date) > 3 * 86400000) return null;
+    return {
+      digest: 'column', title: c.title, date: c.firstSeen, page: c.page, link: c.page, image: c.image,
+      summary: c.summary, source: c.author, section: 'jatim', lang: 'id', areas: [],
+    };
+  }
+
   // The newest wrap-up leads Sorotan Utama for 2 hours. After that it stays on top (up to 12 hours
   // for the daily, 24 for the weekly) until a big story arrives: one reported by two outlets.
   function leadDigest(articles) {
@@ -628,7 +641,7 @@
     var lead = null;
     // On Sorotan Utama, the wrap-ups join the news, and the newest one can take the top spot.
     if (state.section === 'utama' && state.lang !== 'en' && DIGESTS.length) {
-      lead = leadDigest(articles);
+      lead = leadColumn() || leadDigest(articles);
       listed = articles.concat(DIGESTS.filter(function (d) { return Date.now() - new Date(d.date) < 7 * 86400000; })).sort(function (a, b) { return a.date < b.date ? 1 : -1; });
     }
     var featured = stableFeatured(pickFeatured(articles, lead), articles);
@@ -648,7 +661,7 @@
     var key = state.section + '|' + state.lang + '|' + (fresh[0] && fresh[0].digest ? 'd' : 'a');
     var cached = featuredCache[key];
     if (cached) {
-      var pool = articles.concat(DIGESTS);
+      var pool = articles.concat(DIGESTS, leadColumn() || []);
       var again = cached.map(function (link) { return pool.find(function (a) { return a.link === link; }); });
       if (again.every(Boolean)) return again;
     }

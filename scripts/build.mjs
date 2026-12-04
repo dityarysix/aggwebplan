@@ -910,7 +910,14 @@ async function main() {
   await writeFile(path.join(dist, 'catatan', 'index.html'),
     renderColumnsPage(withVersions(await readFile(path.join(root, 'src', 'columns.html'), 'utf8'), '../'), columns));
   if (columns.length) console.log(`  Catatan Sepekan: ${columns.length} published`);
-  data.columns = columns.slice(0, 1).map(({ html, ...c }) => ({ ...c, summary: shorten(c.summary, 320) }));
+  // When each column first appeared (kept in data/, with a copy on the site), so the front page can
+  // make a new Catatan Sepekan the top story for its first 2 hours.
+  const seenFile = path.join(root, 'data', 'columns-seen.json');
+  const columnsSeen = await readSaved(seenFile, 'columns-seen.json');
+  const nowIso = new Date().toISOString();
+  for (const c of columns) columnsSeen[c.page] ||= nowIso;
+  await writeFile(seenFile, JSON.stringify(columnsSeen) + '\n');
+  data.columns = columns.slice(0, 1).map(({ html, ...c }) => ({ ...c, summary: shorten(c.summary, 320), firstSeen: columnsSeen[c.page] }));
   // Jelajah Jatim: the editor's own tourism stories, from jelajah/*.md, shown on top of that tab.
   const own = await readColumns(path.join(root, 'jelajah'), 'jelajah');
   if (own.length) await mkdir(path.join(dist, 'jelajah'), { recursive: true });
@@ -963,6 +970,7 @@ async function main() {
   await mkdir(path.join(dist, 'data'), { recursive: true });
   await copyFile(pagesFile, path.join(dist, 'data', 'pages.json'));
   await copyFile(digestsFile, path.join(dist, 'data', 'digests.json'));
+  await copyFile(seenFile, path.join(dist, 'data', 'columns-seen.json'));
   // The weather for the Cuaca panel: a small file the page loads once, and its backup copy.
   await writeFile(path.join(dist, 'cuaca.json'), JSON.stringify(cuaca) + '\n');
   await writeFile(path.join(dist, 'data', 'cuaca.json'), JSON.stringify(cuaca) + '\n');
