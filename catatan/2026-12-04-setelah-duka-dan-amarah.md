@@ -1,6 +1,6 @@
 ---
 judul: Setelah Duka dan Amarah, Kasus Malang Menagih Perubahan
-tanggal: 2026-12-06
+tanggal: 2026-12-04
 penulis: Redaksi
 gambar:
 ---
@@ -11,7 +11,7 @@ Penyidikan juga membuka hal yang lebih pahit. Menurut [Radar Malang](https://rad
 
 Di sisi lain, amarah publik meninggalkan jejak sendiri. Menurut [Radar Malang](https://radarmalang.jawapos.com/kriminal-kasuistika/2612030030/polda-jatim-tetapkan-19-tersangka-kerusuhan-malang-1-anak-diproses-khusus), Polda Jatim menetapkan 19 orang dewasa sebagai tersangka dalam rangkaian kerusuhan di Kota Malang pada 28 November hingga 1 Desember, selain menangani satu anak melalui peradilan khusus anak. Pada 28–29 November saja, 172 orang diamankan. Kerusakan fasilitas publik, menurut [Radar Malang](https://radarmalang.jawapos.com/malang-hari-ini/2612010045/kerusakan-fasilitas-publik-akibat-kerusuhan-di-malang-capai-rp-270-juta), mencapai Rp270 juta. Menuntut keadilan adalah hak, tetapi keadilan yang dikawal dengan perusakan justru memperpanjang daftar yang harus dipertanggungjawabkan.
 
-Respons dari sekolah dan pemerintah daerah datang bertubi-tubi. Deklarasi antiperundungan digelar di Bondowoso, Jember, Situbondo, dan Mojokerto. Menurut [Suara Surabaya](https://www.suarasurabaya.net/kelanakota/2026/pelaku-bullying-tidak-bisa-naik-kelas-ini-penegasan-mendikdasmen/), Mendikdasmen Abdul Mu'ti menegaskan bahwa pelaku perundungan tidak bisa naik kelas, karena penilaian kenaikan kelas kini mencakup karakter. Dalam deklarasi bersama di Kota Batu, [Malang Post](https://malang-post.com/2026/12/03/deklarasi-antiperundungan-tidak-cukup-seremonial-cak-nur-minta-semua-pihak-lindungi-anak/) mengutip pesan agar deklarasi tidak berhenti pada seremoni. Pesan itu patut diperhatikan: deklarasi hanya berarti kalau berubah menjadi kebiasaan di ruang kelas, di halaman sekolah, dan di rumah.
+Respons dari sekolah dan pemerintah daerah datang bertubi-tubi. Deklarasi antiperundungan digelar di Bondowoso, Jember, dan Situbondo, sementara di Mojokerto ratusan pelajar dan pemuda menyalakan seribu lilin untuk korban. Menurut [Suara Surabaya](https://www.suarasurabaya.net/kelanakota/2026/pelaku-bullying-tidak-bisa-naik-kelas-ini-penegasan-mendikdasmen/), Mendikdasmen Abdul Mu'ti menegaskan bahwa pelaku perundungan tidak bisa naik kelas, karena penilaian kenaikan kelas kini mencakup karakter. Dalam deklarasi bersama di Kota Batu, [Malang Post](https://malang-post.com/2026/12/03/deklarasi-antiperundungan-tidak-cukup-seremonial-cak-nur-minta-semua-pihak-lindungi-anak/) mengutip pesan agar deklarasi tidak berhenti pada seremoni. Pesan itu patut diperhatikan: deklarasi hanya berarti kalau berubah menjadi kebiasaan di ruang kelas, di halaman sekolah, dan di rumah.
 
 Duka itu juga terbawa ke lapangan sepak bola. Menurut [Radar Malang](https://radarmalang.jawapos.com/olahraga/2611300055/menang-setelah-tujuh-tahun-arema-persembahkan-tiga-poin-untuk-silva), kemenangan Arema FC atas Persebaya Surabaya pada Minggu sore (29/11) mengakhiri rekor negatif pertemuan selama tujuh tahun, dan tiga poin itu dipersembahkan untuk korban. Sebelum laga, pemain kedua tim mengheningkan cipta di tengah lapangan, lalu berfoto bersama sambil membentangkan spanduk seruan melawan perundungan. Dua klub yang selama ini bersaing sengit bersepakat pada satu hal: perundungan tidak boleh dibiarkan.
 
