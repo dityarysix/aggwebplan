@@ -29,7 +29,7 @@ Di dekat WBL ada Tanjung Kodok Beach Resort. Menurut detikJatim, ini hotel binta
 
 ## Lokasi, Jam Buka, dan Tiket
 
-WBL berada di jalur pantai utara Surabaya–Tuban, Kecamatan Paciran. Situs resmi WBL mencantumkan jam operasional pukul 08.30 sampai 16.30 WIB. [JDIH Kabupaten Lamongan](https://jdih.lamongankab.go.id/media/destinasi/wisata-bahari-lamongan) mencatat pukul 08.00 sampai 17.00 WIB, jadi konfirmasi jam terbaru ke pengelola sebelum berangkat.
+WBL berada di jalur pantai utara Surabaya–Tuban, Kecamatan Paciran. Situs resmi WBL mencantumkan jam operasional pukul 08.30 sampai 16.30 WIB. [JDIH Kabupaten Lamongan](https://jdih.lamongankab.go.id/media/destinasi/wisata-bahari-lamongan) mencatat pukul 08.00 sampai 17.00 WIB, sehingga jam terbaru perlu dikonfirmasi ke pengelola sebelum berangkat.
 
 Dinas Pariwisata Lamongan [mengumumkan](https://disbudporapar.lamongankab.go.id/posting/49092) harga tiket masuk WBL terbaru yang berlaku mulai Januari 2026. Menurut daftar harga di situs resmi WBL, tarifnya sebagai berikut (hari kerja Senin sampai Kamis; akhir pekan Jumat sampai Minggu, musim libur, dan libur nasional):
 
@@ -39,19 +39,19 @@ Dinas Pariwisata Lamongan [mengumumkan](https://disbudporapar.lamongankab.go.id/
 - **Tiket terusan WBL + Maharani Zoo & Goa:** Rp115.000 hari kerja dan Rp145.000 akhir pekan, termasuk akses masuk wahana BSC.
 - **Wahana BSC (tiket terpisah):** Rp15.000 hari kerja dan Rp20.000 akhir pekan.
 
-Pengelola menegaskan harga bisa berubah sewaktu-waktu, jadi periksa daftar harga terbaru sebelum membeli tiket.
+Pengelola menegaskan harga bisa berubah sewaktu-waktu, sehingga daftar harga terbaru perlu diperiksa sebelum membeli tiket.
 
 ## Tips
 
-**Datang lebih awal:** WBL buka pukul 08.30 WIB menurut situs resmi WBL. Datang saat jam buka memberi waktu lebih banyak untuk mencoba wahana populer sebelum antrean memanjang.
+**Datang lebih awal:** WBL buka pukul 08.30 WIB menurut situs resmi WBL. Kunjungan saat jam buka memberi waktu lebih banyak untuk mencoba wahana populer sebelum antrean memanjang.
 
-**Pakaian:** pesisir utara cenderung panas dan terik. Pakai pakaian yang nyaman, topi, dan kacamata hitam.
+**Pakaian:** pesisir utara cenderung panas dan terik, sehingga pakaian yang nyaman, topi, dan kacamata hitam dianjurkan.
 
-**Tabir surya:** banyak aktivitas di luar ruangan, jadi lindungi kulit.
+**Tabir surya:** banyak aktivitas di luar ruangan, sehingga kulit perlu dilindungi.
 
-**Pakaian ganti:** ada banyak wahana air dan kolam renang, jadi bawa pakaian ganti.
+**Pakaian ganti:** ada banyak wahana air dan kolam renang, sehingga pakaian ganti perlu dibawa.
 
-**Cek promo:** tarif dan paket gabungan berubah-ubah. Periksa pengumuman terbaru sebelum membeli tiket.
+**Cek promo:** tarif dan paket gabungan berubah-ubah, sehingga pengumuman terbaru perlu diperiksa sebelum membeli tiket.
 
 ## Referensi
 

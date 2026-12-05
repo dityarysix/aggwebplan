@@ -29,7 +29,7 @@ Artikel yang sama menggambarkan jalannya beraspal halus tetapi berkelok-kelok da
 
 ## Tiket
 
-Menurut artikel Perumda Jasa Yasa Kabupaten Malang yang terbit pada 19 Desember 2020, tiket masuk Rp15.000 per orang, parkir sepeda motor Rp5.000, dan parkir kendaraan roda empat Rp10.000. Artikel itu sudah beberapa tahun, dan sumber lain mencatat angka berbeda: [Orami](https://www.orami.co.id/magazine/pantai-balekambang) menulis Rp10.000 pada Senin–Jumat dan Rp15.000 pada akhir pekan, sedangkan [RRI](https://rri.co.id/wisata/2327758/pesona-pantai-balekambang-wisata-tanah-lot-versi-jawa-timur) menyebut Rp20.000. Karena tarif bisa berubah, tanyakan harga terbaru ke pengelola sebelum berangkat.
+Menurut artikel Perumda Jasa Yasa Kabupaten Malang yang terbit pada 19 Desember 2020, tiket masuk Rp15.000 per orang, parkir sepeda motor Rp5.000, dan parkir kendaraan roda empat Rp10.000. Artikel itu sudah beberapa tahun, dan sumber lain mencatat angka berbeda: [Orami](https://www.orami.co.id/magazine/pantai-balekambang) menulis Rp10.000 pada Senin–Jumat dan Rp15.000 pada akhir pekan, sedangkan [RRI](https://rri.co.id/wisata/2327758/pesona-pantai-balekambang-wisata-tanah-lot-versi-jawa-timur) menyebut Rp20.000. Karena tarif bisa berubah, harga terbaru perlu ditanyakan ke pengelola sebelum berangkat.
 
 ## Fasilitas dan Aktivitas
 
@@ -39,13 +39,13 @@ Artikel itu juga menyebut mitos bahwa air laut di sini bisa membuat wajah awet m
 
 ## Keselamatan
 
-Ombak di pantai selatan ini tinggi, jadi patuhi rambu peringatan dari pengelola dan jangan berenang di area terbuka. Pasir putihnya luas dan aman dinikmati dengan berjalan di tepi pantai, bermain, atau piknik.
+Ombak di pantai selatan ini tinggi, sehingga rambu peringatan dari pengelola perlu dipatuhi dan berenang di area terbuka tidak dianjurkan. Pasir putihnya luas dan aman dinikmati dengan berjalan di tepi pantai, bermain, atau piknik.
 
 ## Tips
 
 **Waktu kunjungan:** menurut [Tiket.com](https://www.tiket.com/id-id/stories/tips/pantai-balekambang-daya-tarik-lokasi-dan-tips-berkunjung), waktu terbaik adalah pagi atau sore menjelang matahari terbenam, saat suhu lebih bersahabat dan cahaya bagus untuk foto.
 
-**Perlengkapan:** bawa tabir surya dan kacamata hitam karena terik di pesisir selatan bisa menyengat.
+**Perlengkapan:** tabir surya dan kacamata hitam dianjurkan karena terik di pesisir selatan bisa menyengat.
 
 **Stamina:** menyeberangi jembatan dan menjelajahi pulau-pulau karang memerlukan tenaga.
 

@@ -7,7 +7,7 @@ kredit: Foto: Pemerintah Kabupaten Pacitan (pacitankab.go.id)
 kredit-tautan: https://pacitankab.go.id/pad-pariwisata-pacitan-semester-i-2026-tembus-rp667-miliar-klayar-dan-watu-karung-jadi-motor-pertumbuhan/
 ---
 
-Di pesisir selatan Pacitan, Pantai Klayar menawarkan pemandangan yang berbeda dari pantai pada umumnya. Pasir terang membentang di antara batu-batu karang, sementara ombak Samudra Hindia datang bergulung dengan tenaga besar. Perjalanan saya ke sana berkesan baik, dan saya mengerti mengapa pantai ini terus ramai: [Pemkab Pacitan](https://pacitankab.go.id/pad-pariwisata-pacitan-semester-i-2026-tembus-rp667-miliar-klayar-dan-watu-karung-jadi-motor-pertumbuhan/) menyebut Klayar dan Watu Karung sebagai penyumbang pendapatan wisata tertinggi di kabupaten itu pada semester I 2026.
+Di pesisir selatan Pacitan, Pantai Klayar menawarkan pemandangan yang berbeda dari pantai pada umumnya. Pasir terang membentang di antara batu-batu karang, sementara ombak Samudra Hindia datang bergulung dengan tenaga besar. Pantai ini terus ramai: [Pemkab Pacitan](https://pacitankab.go.id/pad-pariwisata-pacitan-semester-i-2026-tembus-rp667-miliar-klayar-dan-watu-karung-jadi-motor-pertumbuhan/) menyebut Klayar dan Watu Karung sebagai penyumbang pendapatan wisata tertinggi di kabupaten itu pada semester I 2026.
 
 ## Batu Sphinx
 
@@ -21,19 +21,19 @@ Klayar juga dikenal lewat fenomena Seruling Samudra. Menurut [CNN Indonesia](htt
 
 Pantai Klayar berada di Desa Sendang, Kecamatan Donorojo, Kabupaten Pacitan, sekitar 40 kilometer ke arah barat dari pusat kota. Waktu tempuhnya disebut antara 45 menit dan 1,5 jam, tergantung sumber dan kondisi lalu lintas.
 
-Tarif masuk terakhir yang saya temukan adalah Rp15.000 untuk dewasa dan Rp10.000 untuk anak. Menurut [Badan Otorita Borobudur (Kemenparekraf)](https://bob.kemenparekraf.go.id/314084-pantai-klayar-pacitan/), tarif itu berlaku sejak 15 Februari 2021 berdasarkan Perda Pacitan Nomor 3 Tahun 2020. Tarif bisa berubah, jadi periksa informasi terbaru dari pengelola atau Dinas Pariwisata Pacitan sebelum berangkat. Menurut [travelspromo.com](https://travelspromo.com/htm-wisata/pantai-klayar-pacitan/), pantai ini tidak menerapkan jam operasional dan bisa dikunjungi setiap hari selama 24 jam. Karena itu jam buka sebaiknya dikonfirmasi juga ke pengelola.
+Tarif masuk terakhir yang tercatat adalah Rp15.000 untuk dewasa dan Rp10.000 untuk anak. Menurut [Badan Otorita Borobudur (Kemenparekraf)](https://bob.kemenparekraf.go.id/314084-pantai-klayar-pacitan/), tarif itu berlaku sejak 15 Februari 2021 berdasarkan Perda Pacitan Nomor 3 Tahun 2020. Tarif bisa berubah, sehingga informasi terbaru perlu ditanyakan ke pengelola atau Dinas Pariwisata Pacitan sebelum berangkat. Menurut [travelspromo.com](https://travelspromo.com/htm-wisata/pantai-klayar-pacitan/), pantai ini tidak menerapkan jam operasional dan bisa dikunjungi setiap hari selama 24 jam. Karena itu jam buka sebaiknya dikonfirmasi juga ke pengelola.
 
 ## Keselamatan
 
-Ombak di pesisir selatan bisa berubah kuat, dan batu karang yang tampak kokoh pun bisa licin saat terkena air. Nikmati Seruling Samudra dari jarak aman, jangan berenang atau mendekati tepian karang tanpa memperhatikan kondisi laut, dan ikuti arahan petugas setempat. Travelspromo.com menyebut pengunjung tidak dapat menyelam atau snorkeling di sini karena ombaknya tinggi dan besar.
+Ombak di pesisir selatan bisa berubah kuat, dan batu karang yang tampak kokoh pun bisa licin saat terkena air. Seruling Samudra sebaiknya dinikmati dari jarak aman. Pengunjung tidak dianjurkan berenang atau mendekati tepian karang tanpa memperhatikan kondisi laut, dan diminta mengikuti arahan petugas setempat. Travelspromo.com menyebut pengunjung tidak dapat menyelam atau snorkeling di sini karena ombaknya tinggi dan besar.
 
 ## Tips
 
-**Perlengkapan:** pakai alas kaki yang nyaman dan tidak licin, serta bawa air minum.
+**Perlengkapan:** alas kaki yang nyaman dan tidak licin serta air minum sebaiknya dibawa.
 
-**Waktu:** siapkan waktu yang cukup untuk perjalanan dan jangan terburu-buru di lokasi.
+**Waktu:** perjalanan membutuhkan waktu yang cukup, dan kunjungan sebaiknya tidak terburu-buru.
 
-**Kebersihan:** bawa kembali sampah Anda.
+**Kebersihan:** sampah sebaiknya dibawa kembali.
 
 ## Referensi
 
