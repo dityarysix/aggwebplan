@@ -608,7 +608,7 @@ function renderColumnsPage(template, columns) {
   if (!columns.length) return template.replace('{{LIST}}', '<p class="empty">Belum ada catatan.</p>');
   const items = columns.map((c) => `        <li class="archive__item">
           <p class="meta"><b>${escapeHtml(c.author)}</b>, <time datetime="${escapeHtml(c.date)}">${escapeHtml(longDate(c.date))}</time></p>
-          <h3 class="title"><a href="../${escapeHtml(c.page)}">${escapeHtml(c.title)}</a></h3>
+          <h2 class="title"><a href="../${escapeHtml(c.page)}">${escapeHtml(c.title)}</a></h2>
           <p class="para">${escapeHtml(shorten(c.summary, 240))}</p>
         </li>`).join('\n');
   return template.replace('{{LIST}}', () => `<ul class="archive__list">\n${items}\n    </ul>`);

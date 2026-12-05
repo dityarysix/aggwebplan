@@ -144,7 +144,7 @@ img { display: block; max-width: 100%; }
 }
 .footer p { margin: 0 0 .5rem; max-width: 70ch; }
 .footer__name { font: 700 1.25rem/1.2 var(--serif); color: var(--tinta); }
-.footer__name span { color: var(--bata); font-weight: 400; font-style: italic; }
+.footer__name span { color: var(--bata-teks); font-weight: 400; font-style: italic; }
 
 /* ---------- Smaller screens ---------- */
 @media (max-width: 860px) {
