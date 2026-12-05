@@ -29,7 +29,7 @@ Untuk makan, detikJatim menyebut ikan bakar, sate kelinci, pecel, dan jagung bak
 
 Menurut detikJatim, Telaga Sarangan berjarak sekitar 16 kilometer atau 25 menit dari pusat Kota Magetan, dan sekitar 19 kilometer atau 40 menit dari Tawangmangu. Telaga dibuka setiap hari selama 24 jam.
 
-Tarif tiket mengacu pada Peraturan Bupati Magetan Nomor 55 Tahun 2017: Rp20.000 untuk dewasa dan Rp10.000 untuk anak, sudah termasuk asuransi Rp1.000 dan menurut detikJatim juga parkir. Biaya di luar tiket, menurut laporan detikJatim yang terbit Januari 2024, antara lain sewa kuda Rp70.000 per putaran serta speedboat Rp60.000 per putaran atau Rp150.000 untuk tiga putaran. Tarif sewa berbeda-beda antar sumber dan dapat berubah. Saya tidak menemukan daftar tarif 2026 di situs resmi Pemkab Magetan, jadi periksa harga terbaru sebelum berangkat.
+Tarif tiket mengacu pada Peraturan Bupati Magetan Nomor 55 Tahun 2017: Rp20.000 untuk dewasa dan Rp10.000 untuk anak, sudah termasuk asuransi Rp1.000 dan menurut detikJatim juga parkir. Biaya di luar tiket, menurut laporan detikJatim yang terbit Januari 2024, antara lain sewa kuda Rp70.000 per putaran serta speedboat Rp60.000 per putaran atau Rp150.000 untuk tiga putaran. Tarif sewa berbeda-beda antar sumber dan dapat berubah. Daftar tarif 2026 belum tercantum di situs resmi Pemkab Magetan yang kami periksa, jadi cek harga terbaru sebelum berangkat.
 
 ## Status dan Keselamatan
 
