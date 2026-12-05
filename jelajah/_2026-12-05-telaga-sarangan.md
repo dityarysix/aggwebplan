@@ -29,23 +29,23 @@ Untuk makan, detikJatim menyebut ikan bakar, sate kelinci, pecel, dan jagung bak
 
 Menurut detikJatim, Telaga Sarangan berjarak sekitar 16 kilometer atau 25 menit dari pusat Kota Magetan, dan sekitar 19 kilometer atau 40 menit dari Tawangmangu. Telaga dibuka setiap hari selama 24 jam.
 
-Tarif tiket mengacu pada Peraturan Bupati Magetan Nomor 55 Tahun 2017: Rp20.000 untuk dewasa dan Rp10.000 untuk anak, sudah termasuk asuransi Rp1.000 dan menurut detikJatim juga parkir. Biaya di luar tiket, menurut laporan detikJatim yang terbit Januari 2024, antara lain sewa kuda Rp70.000 per putaran serta speedboat Rp60.000 per putaran atau Rp150.000 untuk tiga putaran. Tarif sewa berbeda-beda antar sumber dan dapat berubah. Daftar tarif 2026 belum tercantum di situs resmi Pemkab Magetan yang kami periksa, jadi cek harga terbaru sebelum berangkat.
+Tarif tiket mengacu pada Peraturan Bupati Magetan Nomor 55 Tahun 2017: Rp20.000 untuk dewasa dan Rp10.000 untuk anak, sudah termasuk asuransi Rp1.000 dan menurut detikJatim juga parkir. Biaya di luar tiket, menurut laporan detikJatim yang terbit Januari 2024, antara lain sewa kuda Rp70.000 per putaran serta speedboat Rp60.000 per putaran atau Rp150.000 untuk tiga putaran. Tarif sewa berbeda-beda antar sumber dan dapat berubah. Daftar tarif 2026 belum tercantum di situs resmi Pemkab Magetan, jadi pengunjung disarankan mengecek harga terbaru sebelum berangkat.
 
 ## Status dan Keselamatan
 
 Pada Januari 2026, kawasan ini dilanda longsor. Menurut [Beritajatim](https://beritajatim.com/longsor-telaga-sarangan-magetan-jalur-barat-ditutup), longsor akibat hujan deras pada 15 Januari menutup total jalan lingkar di sisi barat telaga. Dua hari kemudian, menurut [Beritajatim](https://beritajatim.com/telaga-sarangan-longsor-disbudpar-magetan-minta-maaf-bakal-evaluasi-total), longsor di kawasan wisata menyebabkan tujuh sepeda motor terperosok ke telaga dan sejumlah wisatawan tercebur. Disbudpar Magetan menyampaikan permohonan maaf dan berjanji mengevaluasi. Menurut [Beritajatim](https://beritajatim.com/perbaikan-longsor-selatan-telaga-sarangan-masih-tunggu-anggaran-pusat), pada September 2026 perbaikan longsor di bagian selatan masih menunggu kepastian anggaran dari pemerintah pusat.
 
-Pada Maret 2026, Disbudpar dan BPBD Magetan [menyatakan](https://magetan.go.id/sambut-libur-lebaran-pemkab-magetan-pastikan-kawasan-wisata-telaga-sarangan-aman-dan-nyaman-dikunjungi/) kawasan inti wisata dalam keadaan stabil, fasilitas beroperasi normal, dan pengunjung diminta memperhatikan arahan petugas serta waspada terhadap perubahan cuaca. Wikipedia juga mencatat bahwa telaga ini pernah berombak besar akibat angin kencang, menurut penjelasan BMKG. Karena Sarangan berada di lereng gunung dengan hujan yang kerap deras, cek cuaca dan ikuti arahan petugas sebelum dan selama berkunjung.
+Pada Maret 2026, Disbudpar dan BPBD Magetan [menyatakan](https://magetan.go.id/sambut-libur-lebaran-pemkab-magetan-pastikan-kawasan-wisata-telaga-sarangan-aman-dan-nyaman-dikunjungi/) kawasan inti wisata dalam keadaan stabil, fasilitas beroperasi normal, dan pengunjung diminta memperhatikan arahan petugas serta waspada terhadap perubahan cuaca. Wikipedia juga mencatat bahwa telaga ini pernah berombak besar akibat angin kencang, menurut penjelasan BMKG. Karena Sarangan berada di lereng gunung dengan hujan yang kerap deras, cuaca dan arahan petugas perlu diperhatikan sebelum dan selama berkunjung.
 
 ## Tips
 
-**Waktu kunjungan:** datanglah pada hari kerja kalau memungkinkan, karena akhir pekan dan libur panjang biasanya ramai.
+**Waktu kunjungan:** hari kerja lebih disarankan kalau memungkinkan, karena akhir pekan dan libur panjang biasanya ramai.
 
-**Pakaian:** suhu di sini 15 sampai 20 derajat Celsius dan bisa lebih dingin pada pagi dan malam hari. Bawa jaket.
+**Pakaian:** suhu di sini 15 sampai 20 derajat Celsius dan bisa lebih dingin pada pagi dan malam hari, sehingga jaket sebaiknya dibawa.
 
-**Keselamatan:** ikuti arahan petugas dan hindari area yang ditutup, terutama saat hujan deras.
+**Keselamatan:** pengunjung diminta mengikuti arahan petugas dan menghindari area yang ditutup, terutama saat hujan deras.
 
-**Kebersihan:** jangan membuang sampah ke telaga.
+**Kebersihan:** sampah tidak boleh dibuang ke telaga.
 
 ## Referensi
 
