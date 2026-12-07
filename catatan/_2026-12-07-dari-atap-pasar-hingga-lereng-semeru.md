@@ -1,5 +1,5 @@
 ---
-judul: Dari Atap Pasar hingga Lereng Semeru: Pekan yang Menagih Hal-Hal Dasar
+judul: Dari Atap Pasar hingga Lereng Semeru: Akhir Pekan yang Meminta Perhatian
 tanggal: 2026-12-07
 penulis: Redaksi
 gambar:
