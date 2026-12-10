@@ -11,7 +11,7 @@ Wisata Bahari Lamongan (WBL) berada di Kecamatan Paciran, Kabupaten Lamongan, di
 
 ## Dari Pantai Tanjung Kodok
 
-WBL dibangun di lokasi yang dahulu dikenal sebagai Pantai Tanjung Kodok. Menurut [detikJatim](https://www.detik.com/jatim/wisata/d-6379829/5-daya-tarik-tanjung-kodok-lamongan), nama itu merujuk pada batu karang di tepi pantai yang bentuknya menyerupai kodok. Di kawasan itu juga ada menara yang dipakai pemerintah dan ulama untuk mengamati hilal. Pada 1983, NASA melakukan pengamatan Gerhana Matahari Total dari Tanjung Kodok karena posisinya dinilai strategis.
+WBL dibangun di lokasi yang dahulu dikenal sebagai Pantai Tanjung Kodok. Tanjung Kodok sendiri berada di Jalan Raya Paciran, Kecamatan Paciran, Kabupaten Lamongan, dan sampai kini namanya melekat pada kawasan di sekitar WBL. Menurut [detikJatim](https://www.detik.com/jatim/wisata/d-6379829/5-daya-tarik-tanjung-kodok-lamongan), nama itu merujuk pada batu karang di tepi pantai yang bentuknya menyerupai kodok. Di kawasan itu juga ada menara yang dipakai pemerintah dan ulama untuk mengamati hilal. Pada 1983, NASA melakukan pengamatan Gerhana Matahari Total dari Tanjung Kodok karena posisinya dinilai strategis.
 
 ## Wahana
 
