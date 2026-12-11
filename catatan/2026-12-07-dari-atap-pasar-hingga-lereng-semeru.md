@@ -2,7 +2,9 @@
 judul: Dari Atap Pasar hingga Lereng Semeru: Akhir Pekan yang Meminta Perhatian
 tanggal: 2026-12-07
 penulis: Redaksi
-gambar:
+gambar: https://jatimsepekan.com/foto/pasar-singosari-antara.jpg
+kredit: Foto: Antara (via Suara Surabaya)
+kredit-tautan: https://www.suarasurabaya.net/kelanakota/2026/atap-pasar-singosari-roboh-sebabkan-dua-orang-meninggal-pemkab-malang-audit-seluruh-pasar/
 ---
 
 Pekan ini dibuka dengan kabar duka dari sebuah pasar. Menurut [Suara Surabaya](https://www.suarasurabaya.net/kelanakota/2026/kronologi-atap-pasar-singosari-malang-roboh-dua-orang-meninggal-dunia/), atap balkon lantai dua di sisi barat Pasar Singosari, Kabupaten Malang, roboh pada Minggu (6/12) dini hari, sekitar pukul 03.30 WIB, dan menewaskan dua pedagang yang berada di sekitar lokasi. Menurut [detikJatim](https://www.detik.com/jatim/berita/d-8785988/polisi-olah-tkp-pasar-singosari-malang-yang-ambruk-tewaskan-2-orang), polisi melakukan olah tempat kejadian perkara untuk mencari penyebab ambruknya atap dan beton selasar itu.

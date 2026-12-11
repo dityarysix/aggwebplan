@@ -2,7 +2,9 @@
 judul: Setelah Duka dan Amarah, Kasus Malang Menagih Perubahan
 tanggal: 2026-12-04
 penulis: Redaksi
-gambar:
+gambar: https://jatimsepekan.com/foto/polda-jatim-kabid-humas.jpg
+kredit: Foto: Dokumen Polresta Malang Kota (via Radar Malang)
+kredit-tautan: https://radarmalang.jawapos.com/kriminal-kasuistika/2612030049/selain-silva-polisi-temukan-enam-anak-jadi-korban-penganiayaan-can-dkk
 ---
 
 Seminggu setelah Catatan Sepekan lalu, kasus kematian siswi SMAN 7 Kota Malang berkembang dari kabar duka menjadi perkara hukum yang jauh lebih berat. Menurut [JatimTIMES](https://jatimtimes.com/baca/3331354740/20261203/153900/penyidik-terapkan-pasal-pembunuhan-berencana-terhadap-penganiaya-siswi-sman-7-malang), Polda Jawa Timur memperluas konstruksi hukum terhadap empat anak berhadapan dengan hukum dengan menambahkan sangkaan pembunuhan berencana (Pasal 459 KUHP), tanpa menghapus ketentuan Undang-Undang Perlindungan Anak. Langkah itu diambil setelah penyidik berkoordinasi dengan kejaksaan. Menurut [Radar Jember](https://radarjember.jawapos.com/hukum-dan-kriminal/2612030010/terungkap-lewat-50-adegan-rekonstruksi-empat-tersangka-kasus-silva-kini-dijerat-pasal-berat), rekonstruksi digelar pada Rabu (2/12) dengan 50 adegan, dan total tersangka dalam kasus ini kini menjadi delapan orang.

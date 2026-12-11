@@ -2,7 +2,9 @@
 judul: Dari Ruang Kelas hingga Rumah Pompa: Sepekan yang Menguji Kepedulian Kita
 tanggal: 2026-11-29
 penulis: Redaksi
-gambar:
+gambar: https://jatimsepekan.com/foto/surabaya-drainase-rumah-pompa.jpg
+kredit: Foto: Pemerintah Kota Surabaya (surabaya.go.id)
+kredit-tautan: https://www.surabaya.go.id/id/berita/25560/pemkot-surabaya-targetkan-proyek-saluran-air-dan-rumah-pompa-rampung-november
 ---
 
 Seorang siswi kelas XII SMAN 7 Kota Malang meninggal dunia setelah diduga dikeroyok sejumlah temannya pada Rabu (25/11) malam. Korban sempat dibawa ke RS Lavalette, tetapi nyawanya tidak tertolong. Setelah gelar perkara, Polresta Malang Kota menetapkan empat anak perempuan sebagai pelaku berdasarkan alat bukti dan keterangan delapan saksi. Kasus ini ramai disebut sebagai perundungan yang berujung maut, dan proses hukumnya masih berjalan.
