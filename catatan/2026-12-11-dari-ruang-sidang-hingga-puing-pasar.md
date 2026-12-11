@@ -2,7 +2,9 @@
 judul: Dari Ruang Sidang hingga Puing Pasar: Pekan Ketika Tanggung Jawab Mulai Dicari
 tanggal: 2026-12-11
 penulis: Redaksi
-gambar:
+gambar: https://jatimsepekan.com/foto/pasar-singosari.jpg
+kredit: Foto: BPBD Kabupaten Malang (via Suara Surabaya)
+kredit-tautan: https://www.suarasurabaya.net/kelanakota/2026/kronologi-atap-pasar-singosari-malang-roboh-dua-orang-meninggal-dunia/
 ---
 
 Kasus kematian siswi SMAN 7 Kota Malang memasuki babak baru. Menurut [Beritajatim](https://beritajatim.com/berkas-kematian-siswi-di-malang-dinyatakan-lengkap-4-anak-dijerat-pembunuhan-berencana), Kejari Kota Malang menyatakan berkas perkara empat anak berhadapan dengan hukum lengkap (P-21) lewat surat tertanggal 7 Desember, dengan pembunuhan berencana (Pasal 459 KUHP) sebagai sangkaan kesatu dan dua sangkaan alternatif lainnya. Menurut [Suara Surabaya](https://www.suarasurabaya.net/kelanakota/2026/kasus-penganiayaan-maut-silva-segera-disidangkan-4-tersangka-diserahkan-ke-kejaksaan/), penyidik Polda Jatim menyerahkan keempat tersangka beserta barang bukti kepada jaksa (tahap II) di Lapas Perempuan Kelas IIA Malang pada Jumat (11/12). Menurut [detikJatim](https://www.detik.com/jatim/hukum-dan-kriminal/d-8792422/kajati-jatim-pastikan-utamakan-keadilan-di-kasus-kematian-silva), Kajati Jatim menyebut sidang akan digelar di Pengadilan Negeri Malang dengan tim jaksa gabungan Kejari Kota Malang dan Kejati Jatim, dan menegaskan keadilan akan diutamakan.
