@@ -1,6 +1,6 @@
 ---
 judul: Dari Ruang Sidang hingga Puing Pasar: Pekan Ketika Tanggung Jawab Mulai Dicari
-tanggal: 2026-12-13
+tanggal: 2026-12-11
 penulis: Redaksi
 gambar:
 ---
