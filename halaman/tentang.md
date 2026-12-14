@@ -11,7 +11,7 @@ deskripsi: Jawa Timur Sepekan merangkum peristiwa di Jawa Timur dari media teper
 - **Sorotan Utama**: berita terpenting dari seluruh Jawa Timur.
 - **Surabaya Raya, Malang Raya, Madura, Mataraman, dan Tapal Kuda**: berita per wilayah.
 - **Dunia**: berita internasional pilihan.
-- **Catatan Sepekan**: kolom tulisan redaksi tentang peristiwa di Jawa Timur.
+- **Catatan Sepekan**: kolom tulisan redaksi tentang peristiwa di Jawa Timur, terbit dua kali seminggu: Senin sebagai pembuka pekan dan Jumat sebagai rangkuman pekan.
 
 ## Cara kami bekerja
 

@@ -22,10 +22,13 @@ Baca `README.md` untuk cara kerja teknis (sumber berita, build, kontrol).
 ## Tulisan
 
 ### Catatan Sepekan (`catatan/`)
-- Terbit **2x seminggu: Jumat = rangkuman pekan, Senin = pembuka pekan.** Senin 08.30 WIB terbit, lalu
-  pengingat AdSense 09.30 WIB (jika masih relevan).
+- Terbit **2x seminggu: Jumat = rangkuman pekan, Senin = pembuka pekan.** **08.30 WIB adalah jam terbit** (Senin);
+  draf harus sudah siap sebelumnya (Senin paling lambat 07.30, atau Minggu malam) dan sudah disunting pengguna.
+  Jumat: draf sore (sekitar 15.00), terbit setelah pengguna menyunting. Pengingat AdSense 09.30 WIB menyusul bila masih relevan.
 - Suara redaksi: "kita" boleh dipakai, terutama di penutup. Atribusi di tiap fakta ("Menurut …") dengan tautan sumber.
   Variasikan cara menyebut sumber; jangan monoton.
+- Pilih tautan sumber yang alamat URL-nya **tidak memuat nama korban** bila ada pilihan lain. Tautan lama di edisi
+  11 Des dibiarkan (keputusan pengguna).
 - Tutup dengan `*Catatan ini disusun dengan bantuan AI.*`
 - Alur: ambil berita dari https://jatimsepekan.com/edisi.json (atau `data/`), kelompokkan topik, baca artikel sumber,
   tulis draf `catatan/_YYYY-MM-DD-judul.md`, commit + push, **tampilkan draf lengkap di chat**, pengguna menyunting,
