@@ -27,6 +27,7 @@ Baca `README.md` untuk cara kerja teknis (sumber berita, build, kontrol).
   Jumat: draf sore (sekitar 15.00), terbit setelah pengguna menyunting. Pengingat AdSense 09.30 WIB menyusul bila masih relevan.
 - Suara redaksi: "kita" boleh dipakai, terutama di penutup. Atribusi di tiap fakta ("Menurut …") dengan tautan sumber.
   Variasikan cara menyebut sumber; jangan monoton.
+- **Jangan pakai Antara** (Antara Jatim, Antara English) sebagai sumber fakta, tautan, atau foto di Catatan dan Jelajah (keputusan pengguna, 18 Des 2026; situsnya melarang pengambilan isi oleh AI tanpa izin). Tulisan lama dibiarkan.
 - Pilih tautan sumber yang alamat URL-nya **tidak memuat nama korban** bila ada pilihan lain. Tautan lama di edisi
   11 Des dibiarkan (keputusan pengguna).
 - Tutup dengan `*Catatan ini disusun dengan bantuan AI.*`
