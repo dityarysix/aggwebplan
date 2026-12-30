@@ -812,6 +812,8 @@ async function main() {
   tagAreas(archive, matchers);
   await writeStories(archive);
   let digests = (await readSaved(digestsFile, 'digests.json')).digests || [];
+  // One-time repair: this wrap-up named a victim, so it is written again under the new naming rule.
+  digests = digests.filter((d) => !(d.page === 'berita/ringkasan-harian-2026-12-30.html' && d.date < '2026-12-30T11:59:49.000Z'));
   await writeDigests(archive, digests);
   digests = digests.filter((d) => !removedLinks.has(d.page));  // removed in kontrol.json
   // Wrap-up pages stay online (Google may have listed them); the front page shows only this week's.

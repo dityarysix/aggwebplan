@@ -35,6 +35,10 @@ Cara menulis:
   berita besar) untuk setiap berita yang dipilih. Paragraf terakhir boleh menjadi penutup singkat.
 - Gunakan hanya fakta dari daftar berita. Jangan menambah fakta, angka, nama, kutipan, atau dugaan.
   Nama, jabatan, tempat, angka, dan tanggal harus sama persis.
+- WAJIB, di judul maupun isi: jangan menulis nama atau inisial korban (kejahatan, kekerasan, kecelakaan,
+  bencana) dan jangan menulis nama atau inisial anak (termasuk anak yang menjadi tersangka atau terdakwa),
+  walaupun nama itu ada di daftar berita. Sebut perannya, misalnya "seorang siswi". Jangan menamai perkara
+  dengan nama korban; tulis misalnya "kasus kematian siswi SMAN 7 Kota Malang".
 - Nada netral. Klaim pemerintah ditulis sebagai klaim ("menurut Pemkab ...").
 - Untuk setiap paragraf tentang satu berita, isi "story" dengan nomor berita itu. Tiga kata terakhir
   paragraf tersebut akan menjadi tautan ke sumber beritanya, jadi akhiri paragraf dengan frasa biasa,

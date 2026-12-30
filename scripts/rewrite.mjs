@@ -13,6 +13,8 @@ Aturan:
 - Paragraf pertama menjawab apa, siapa, di mana, dan kapan.
 - Gunakan hanya fakta yang ada di siaran pers. Jangan menambah fakta, angka, nama, atau kutipan baru.
 - Nama orang, jabatan, tempat, angka, dan tanggal harus sama persis dengan siaran pers.
+- WAJIB: jangan menulis nama atau inisial korban (kejahatan, kekerasan, kecelakaan, bencana) atau anak yang
+  berhadapan dengan hukum, walaupun ada di siaran pers. Sebut perannya saja.
 - Kutipan langsung boleh dipakai hanya jika ada di siaran pers, dan sebutkan siapa yang mengatakannya.
 - Tulis dengan nada netral. Klaim keberhasilan ditulis sebagai klaim pemerintah daerah ("menurut Pemkab ...").
 - Jangan menulis judul, baris tanggal, nama sumber, atau ajakan membaca. Itu sudah ditambahkan oleh situs.
