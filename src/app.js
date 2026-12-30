@@ -223,6 +223,11 @@
     card.appendChild(all);
   }
 
+  // The static list of the editor's writing (already in the page) shows on Sorotan Utama only.
+  function renderWritings() {
+    document.getElementById('writings').hidden = state.section !== 'utama' || state.lang === 'en';
+  }
+
   // The editor's own tourism stories, on top of the Jelajah Jatim tab only (in Indonesian).
   function renderOwn() {
     var section = document.getElementById('own');
@@ -649,6 +654,7 @@
     renderHighlights(featured.slice(1));
     renderColumn();
     renderOwn();
+    renderWritings();
     renderDigestBoxes();
     renderPanels();
     renderDays(listed.filter(function (a) { return featured.indexOf(a) < 0; }));

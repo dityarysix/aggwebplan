@@ -294,6 +294,13 @@ a.more { display: inline-block; text-decoration: none; }
 }
 
 /* ---------- Jelajah Jatim: the editor's own stories on top of the tab ---------- */
+.writings { margin-bottom: 2.5rem; }
+.writings__group + .writings__group { margin-top: 1.75rem; }
+.writings__name { margin: 0 0 .75rem; font-size: 1.2rem; }
+.writings__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.writings__title { font-size: 1.1rem; font-weight: 700; line-height: 1.25; }
+.writings__list p { margin: .3rem 0 0; }
+
 .own { margin-bottom: 2rem; }
 .own__list { display: grid; gap: 1.5rem; }
 .own__card { padding-left: 1.1rem; border-left: 3px solid var(--bata); max-width: 46rem; }

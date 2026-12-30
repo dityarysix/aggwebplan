@@ -453,7 +453,7 @@ function renderStoryPage(template, a) {
     IMAGE: a.image ? `<figure class="story__image"><img src="${escapeHtml(a.image)}" alt="" referrerpolicy="no-referrer"></figure>` : '',
     OG_IMAGE: a.image ? `<meta property="og:image" content="${escapeHtml(a.image)}">` : '',
     // The automatic pages that retell an official release are kept out of Google (Google itself declines most of them as
-    // thin); readers still reach them from the front page. The wrap-ups, columns and own stories stay indexed.
+    // thin); readers still reach them from the front page. Wrap-ups are noindex too; columns and own stories stay indexed.
     ROBOTS: '<meta name="robots" content="noindex, follow">',
     RUBRIC: 'Rilis resmi',
     NOTE: `<p class="story__note">Berita ini disusun ulang dengan bantuan AI dari siaran pers resmi ${escapeHtml(a.source)}. Fakta, nama, dan angka berasal dari siaran pers tersebut.</p>`,
@@ -548,6 +548,7 @@ function renderDigestPage(template, d) {
     URL: `https://${DOMAIN}/${d.page}`,
     IMAGE: d.image ? `<figure class="story__image"><img src="${escapeHtml(d.image)}" alt="" referrerpolicy="no-referrer"></figure>` : '',
     OG_IMAGE: d.image ? `<meta property="og:image" content="${escapeHtml(d.image)}">` : '',
+    ROBOTS: '<meta name="robots" content="noindex, follow">',
     RUBRIC: DIGEST_LABEL[d.kind],
     NOTE: '<p class="story__note">Ringkasan ini ditulis dengan bantuan AI dari berita yang dikumpulkan Jawa Timur Sepekan. Setiap berita ditautkan ke sumber aslinya.</p>',
     SOURCE: 'Redaksi',
@@ -612,6 +613,19 @@ function renderColumnsPage(template, columns) {
           <p class="para">${escapeHtml(shorten(c.summary, 240))}</p>
         </li>`).join('\n');
   return template.replace('{{LIST}}', () => `<ul class="archive__list">\n${items}\n    </ul>`);
+}
+
+// The editor's own writing on the front page, as plain HTML so it is there without JavaScript.
+function renderWritings(columns, own) {
+  const group = (heading, list) => list.length ? `<div class="writings__group">
+          <h3 class="writings__name">${heading}</h3>
+          <ul class="writings__list">
+${list.map((c) => `            <li><a class="writings__title" href="${escapeHtml(c.page)}">${escapeHtml(c.title)}</a>
+              <p class="meta"><time datetime="${escapeHtml(c.date)}">${escapeHtml(longDate(c.date))}</time></p>
+              <p class="para">${escapeHtml(shorten(c.summary, 220))}</p></li>`).join('\n')}
+          </ul>
+        </div>` : '';
+  return group('Catatan Sepekan', columns.slice(0, 6)) + group('Jelajah Jatim', own.slice(0, 6));
 }
 
 // ---------- The editor's report (/laporan/) ----------
@@ -949,7 +963,6 @@ async function main() {
     ...sitePages.map((pg) => ({ loc: `https://${DOMAIN}/${pg.address}/`, lastmod: data.updated })),
     ...columns.map((c) => ({ loc: `https://${DOMAIN}/${c.page}`, lastmod: c.date })),
     ...own.map((c) => ({ loc: `https://${DOMAIN}/${c.page}`, lastmod: c.date })),
-    ...digests.map((d) => ({ loc: `https://${DOMAIN}/${d.page}`, lastmod: d.date })),
   ];
   await writeFile(path.join(dist, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n'
     + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -996,7 +1009,9 @@ async function main() {
 
   const json = JSON.stringify(data).replace(/</g, '\\u003c');
   const template = await readFile(path.join(root, 'src', 'index.html'), 'utf8');
-  await writeFile(path.join(dist, 'index.html'), withVersions(template, '').replace('__NEWS_DATA__', () => json));
+  await writeFile(path.join(dist, 'index.html'), withVersions(template, '')
+    .replace('__OWN_WRITINGS__', () => renderWritings(columns, own))
+    .replace('__NEWS_DATA__', () => json));
 
   const count = (s) => articles.filter((a) => a.section === s).length;
   const inArea = (k) => articles.filter((a) => a.areas?.includes(k)).length;

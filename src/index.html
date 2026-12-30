@@ -14,6 +14,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/serif-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <noscript><style>#lead, #highlights, .week, .controls, .lang { display: none !important; }</style></noscript>
 </head>
 <body>
   <a class="skip" href="#berita" data-t="skip">Langsung ke berita</a>
@@ -52,7 +53,7 @@
     <aside class="side side--left" id="side-jadwal" aria-label="Jadwal Salat"></aside>
 
     <main id="berita" class="page" tabindex="-1">
-      <noscript><p class="empty">Aktifkan JavaScript untuk melihat berita. / Turn on JavaScript to see the news.</p></noscript>
+      <noscript><p class="empty">Aktifkan JavaScript untuk melihat berita terbaru. / Turn on JavaScript to see the latest news.</p></noscript>
 
       <section class="own" id="own" aria-labelledby="own-label" hidden>
         <h2 class="rubric" id="own-label">Dari Redaksi</h2>
@@ -85,6 +86,11 @@
           <article class="digest__card" id="daily-card"></article>
         </section>
       </div>
+
+      <section class="writings" id="writings" aria-labelledby="writings-label">
+        <h2 class="rubric" id="writings-label">Tulisan Redaksi</h2>
+        __OWN_WRITINGS__
+      </section>
 
       <section class="week" aria-labelledby="week-label">
         <h2 class="rubric" id="week-label" data-t="weekLabel">Sepanjang pekan</h2>

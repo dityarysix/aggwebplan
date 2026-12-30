@@ -145,3 +145,8 @@ Halaman `/berita/...` yang menceritakan ulang rilis resmi (ditulis AI) diberi `<
 Google sendiri menolak mengindeks sebagian besar halaman itu karena isinya mirip rilis aslinya. Pembaca tetap bisa membukanya dari halaman depan.
 Halaman yang tetap diindeks: ringkasan harian dan sepekan, Catatan Sepekan, tulisan Jelajah Jatim, dan halaman situs (Tentang, Kontak, Pedoman, Kebijakan Privasi).
 Untuk mengembalikan, hapus baris `ROBOTS` di `renderStoryPage` (`scripts/build.mjs`) dan tambahkan lagi `withPages` ke daftar `urls` sitemap.
+
+## AdSense: tulisan redaksi di halaman depan (Des 2026)
+
+- Halaman depan memuat daftar "Tulisan Redaksi" (Catatan dan Jelajah) sebagai HTML biasa, tampil tanpa JavaScript (`renderWritings` di `scripts/build.mjs`).
+- Ringkasan harian/pekanan (tulisan AI) diberi `noindex` dan tidak masuk `sitemap.xml`. Membatalkan: hapus baris `ROBOTS` di `renderDigestPage` dan tambahkan lagi `digests` ke daftar `urls`.
